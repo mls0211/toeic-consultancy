@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOEIC Mastery - Tư Vấn & Lộ Trình Học Tập</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .step-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold gradient-text">TOEIC Mastery</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-blue-600 font-medium">Trang chủ</a>
+                    <a href="#pathway" class="hover:text-blue-600 font-medium">Lộ trình</a>
+                    <a href="#resources" class="hover:text-blue-600 font-medium">Tài liệu</a>
+                    <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Tư vấn ngay</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative py-20 overflow-hidden bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+                    Chinh phục <span class="gradient-text">TOEIC 900+</span> Với Lộ Trình Cá Nhân Hóa
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-lg">
+                    Hệ thống tư vấn thông minh giúp bạn xác định trình độ, lỗ hổng kiến thức và xây dựng kế hoạch học tập tối ưu trong 3-6 tháng.
+                </p>
+                <div class="flex space-x-4">
+                    <button class="bg-blue-600 text-white px-8 py-4 rounded-lg font-bold shadow-lg hover:bg-blue-700">Test Trình Độ Free</button>
+                    <button class="border-2 border-slate-200 px-8 py-4 rounded-lg font-bold hover:bg-slate-50">Tìm hiểu thêm</button>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="bg-blue-100 rounded-3xl p-4 transform rotate-3">
+                    
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl flex items-center space-x-3">
+                        <div class="bg-green-100 p-2 rounded-full">
+                            <i class="fas fa-check text-green-600"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold">Lộ trình đã sẵn sàng!</p>
+                            <p class="text-xs text-slate-500">Mục tiêu: 750+</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Placement Test Section -->
+    <section class="py-20 bg-slate-100">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Bạn đang ở đâu trên hành trình TOEIC?</h2>
+            <p class="text-slate-600 mb-12">Chỉ mất 15 phút để chúng tôi giúp bạn lập kế hoạch chi tiết.</p>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                <div id="quiz-container">
+                    <div class="mb-6">
+                        <span class="text-blue-600 font-bold uppercase tracking-wider text-sm">Câu hỏi nhanh 01/03</span>
+                        <h3 class="text-xl font-semibold mt-2">Mục tiêu điểm số TOEIC hiện tại của bạn là bao nhiêu?</h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <button onclick="nextStep()" class="p-4 border-2 border-slate-100 rounded-xl hover:border-blue-500 hover:bg-blue-50 transition text-left font-medium">Dưới 450 (Mất gốc/Bắt đầu)</button>
+                        <button onclick="nextStep()" class="p-4 border-2 border-slate-100 rounded-xl hover:border-blue-500 hover:bg-blue-50 transition text-left font-medium">450 - 650 (Cần ra trường)</button>
+                        <button onclick="nextStep()" class="p-4 border-2 border-slate-100 rounded-xl hover:border-blue-500 hover:bg-blue-50 transition text-left font-medium">650 - 850 (Thăng tiến sự nghiệp)</button>
+                        <button onclick="nextStep()" class="p-4 border-2 border-slate-100 rounded-xl hover:border-blue-500 hover:bg-blue-50 transition text-left font-medium">Trên 850 (Chuyên gia/Giảng dạy)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Pathway Section -->
+    <section id="pathway" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Lộ Trình Tư Vấn 3 Giai Đoạn</h2>
+                <p class="text-slate-600">Chúng tôi không chỉ dạy tiếng Anh, chúng tôi xây dựng chiến lược làm bài.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="step-card bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-6 text-2xl font-bold">1</div>
+                    <h3 class="text-xl font-bold mb-4">Diagnosis (Chẩn đoán)</h3>
+                    <p class="text-slate-600 mb-6">Phân tích chi tiết kỹ năng Listening & Reading để tìm ra điểm yếu cụ thể (ngữ pháp, từ vựng hay tốc độ xử lý).</p>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Phân tích 7 phần thi</li>
+                        <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Đánh giá vốn từ vựng</li>
+                    </ul>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="step-card bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mb-6 text-2xl font-bold">2</div>
+                    <h3 class="text-xl font-bold mb-4">Strategy (Chiến thuật)</h3>
+                    <p class="text-slate-600 mb-6">Hướng dẫn kỹ thuật loại trừ, "bắt key" và quản lý thời gian để tối ưu hóa điểm số ngay cả khi không biết hết từ vựng.</p>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li><i class="fas fa-check-circle text-purple-500 mr-2"></i> Mẹo tránh bẫy Part 1-4</li>
+                        <li><i class="fas fa-check-circle text-purple-500 mr-2"></i> Skimming Part 7</li>
+                    </ul>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="step-card bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-6 text-2xl font-bold">3</div>
+                    <h3 class="text-xl font-bold mb-4">Optimization (Tối ưu)</h3>
+                    <p class="text-slate-600 mb-6">Luyện đề thực chiến với kho dữ liệu ETS mới nhất và nhận phản hồi trực tiếp từ chuyên gia tư vấn.</p>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Thi thử định kỳ</li>
+                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Coaching 1-kèm-1</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Form -->
+    <section id="contact" class="py-20 bg-blue-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-4xl font-bold mb-6">Đăng ký nhận tư vấn lộ trình miễn phí</h2>
+                    <p class="text-blue-100 text-lg mb-8">
+                        Đội ngũ chuyên gia sẽ gọi lại cho bạn trong vòng 24h để phân tích trình độ và tặng bộ tài liệu tự học độc quyền.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <div class="flex -space-x-2">
+                            <img class="w-10 h-10 rounded-full border-2 border-blue-600" src="https://i.pravatar.cc/100?u=1" alt="User">
+                            <img class="w-10 h-10 rounded-full border-2 border-blue-600" src="https://i.pravatar.cc/100?u=2" alt="User">
+                            <img class="w-10 h-10 rounded-full border-2 border-blue-600" src="https://i.pravatar.cc/100?u=3" alt="User">
+                        </div>
+                        <span class="text-sm font-medium">Hơn 5,000+ học viên đã tin dùng</span>
+                    </div>
+                </div>
+                <div class="md:w-5/12 bg-white p-8 rounded-2xl shadow-2xl text-slate-900">
+                    <form onsubmit="handleSubmit(event)">
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold mb-2">Họ và tên</label>
+                            <input type="text" placeholder="Nguyễn Văn A" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-blue-500 outline-none">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold mb-2">Số điện thoại</label>
+                            <input type="tel" placeholder="0901 234 567" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-blue-500 outline-none">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold mb-2">Mục tiêu điểm số</label>
+                            <select class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-blue-500 outline-none">
+                                <option>450 - 550</option>
+                                <option>600 - 750</option>
+                                <option>800+</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-orange-500 text-white font-bold py-4 rounded-lg hover:bg-orange-600 transition shadow-lg">Gửi Yêu Cầu Tư Vấn</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="font-bold text-xl gradient-text mb-4">TOEIC Mastery</p>
+            <p class="text-slate-500 text-sm">© 2024 TOEIC Mastery Consultant. All rights reserved.</p>
+            <div class="flex justify-center space-x-6 mt-6">
+                <a href="#" class="text-slate-400 hover:text-blue-600"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-slate-400 hover:text-blue-600"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="text-slate-400 hover:text-blue-600"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        function nextStep() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = `
+                <div class="text-center py-10">
+                    <div class="mb-4 text-green-500 text-5xl">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Tuyệt vời!</h3>
+                    <p class="text-slate-600 mb-6">Chúng tôi đã phân tích sơ bộ nhu cầu của bạn. Hãy để lại thông tin để nhận lộ trình 650+ chi tiết.</p>
+                    <a href="#contact" class="inline-block bg-blue-600 text-white px-8 py-3 rounded-full font-bold">Xem Lộ Trình Của Tôi</a>
+                </div>
+            `;
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            alert("Cảm ơn bạn! Đội ngũ tư vấn sẽ liên hệ với bạn trong thời gian sớm nhất.");
+        }
+    </script>
+</body>
+</html>
